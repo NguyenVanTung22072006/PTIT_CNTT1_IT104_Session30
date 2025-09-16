@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    {
+      "id": 2,
+      "title": "Giặt quần áo",
+      "completed": false
+    },
+    {
+      "id": 3,
+      "title": "Nấu cơm",
+      "completed": true
+    },
+    {
+      "title": "Quét nhà",
+      "completed": false,
+      "id": 4
+    }
+  ]
+}
